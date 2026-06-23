@@ -1,0 +1,67 @@
+h2 {
+    color: black;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration-line: underline;
+}
+
+p {
+    color: brown;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+    margin-top: 40px;
+    text-align: left;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 2px #888;
+}
+
+body {
+    background-image: url("./two back.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h3 {
+    color: red;
+    float: left;
+    border-style: dotted;
+}
+
+.Starters img {
+    display: block;
+    margin: auto;
+}
+
+.food img {
+    padding-right: 10px;
+    display: inline-block;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+    color: firebrick;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-variant: small-caps;
+}
+
+.price {
+    float: right;
+    font-size: medium;
+    color: black;
+    margin-top: 5px;
+}
+
+.mm {
+    font-size: large;
+    font-variant: small-caps;
+    border: 5px solid #5a3a1a;
+    width: 300px;
+    height: 35px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    padding: 5px;
+}
